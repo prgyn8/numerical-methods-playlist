@@ -16,7 +16,7 @@ Walkthroughs for CONM questions. Open slides or a marimo notebook from the **Sou
 
 | # | Question | Title | Source | YouTube |
 |---|----------|-------|--------|---------|
-| 1 | Q1 | Jacobi & Gauss-Seidal Iteration Method | [Notebook](https://molab.marimo.io/notebooks/nb_krSTPfnj4yBA4tL7DuFgML) | [▶️ Watch](https://youtu.be/5Q2SXU1-FjE) |
+| 1 | Q1 | Jacobi & Gauss-Seidal Iteration Method | [Notebook](https://molab.marimo.io/notebooks/nb_krSTPfnj4yBA4tL7DuFgML) | [▶️Watch](https://youtu.be/5Q2SXU1-FjE) |
 | 2 | Q2 (a) | Gauss Legendre Quadrature Numerical Integration | [Notebook](https://molab.marimo.io/notebooks/nb_ZchDiQm2yXfLDoyn1Huw1J) | [▶️ Watch](https://youtu.be/1YvdFRfY-wk) |
 | 3 | Q2 (b) | Deriving Simpson’s 3/8 Rule via Newton Cotes | [Slides](https://www.dropbox.com/scl/fi/1aacxqtuvisumowhpjdrz/Simpson-s-Rule-Derivation.pptx?rlkey=m8bvvgkj4tu0kjxiwlfa7nu0k&st=aetyibi5&dl=0) | [▶️ Watch](https://youtu.be/mDxFfSht6Tg) |
 | 4 | Q3 (a) | Runge-Kutta 4th Order Method | [Notebook](https://molab.marimo.io/notebooks/nb_m8ZS7FY3CVALpTmyFbAFCx) | [▶️ Watch](https://youtu.be/AyJMk56kQBU) |
