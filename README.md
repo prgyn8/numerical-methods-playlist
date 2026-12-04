@@ -8,9 +8,9 @@ Walkthroughs for CONM questions. Open slides or a marimo notebook from the **Sou
 |---|----------|-------|--------|---------|
 | 1 | Q1 | Brute Force v/s Recurrence Relation (Solving Polynomials) | [Slides](https://www.dropbox.com/scl/fi/6ely9f96vn3vv28j5iu6c/Polynomial-Algorithms.pptx?rlkey=kifhj7rhribnax9w43l2smrw7&st=v4dk434r&dl=0) | [▶️ Watch](https://youtu.be/ZN1sql0w4VY) |
 | 2 | Q2 | Floating-Point Arithmetic | [Slides](https://www.dropbox.com/scl/fi/ewypppk6ijljkvdwv69bo/Floating-Point-Arithmetic.pptx?rlkey=1h6opz7k01ivwdrjfsm55h068&st=vipjxvmk&dl=0) | [▶️ Watch](https://youtu.be/RMRVysI0Sy8) |
-| 3 | Q3 | Floating Point Laws | [Slides](https://www.dropbox.com/scl/fi/tea088vggvxrgt2ga9km8/Floating_Point_Laws.pptx?rlkey=s0e82p0jsyfqo9mgmtuz61ztv&st=hah11duv&dl=0) |  |
-| 4 | Q4 | True/False Comparison | [Slides](https://www.dropbox.com/scl/fi/iz5zf8cusnat1wpf5968s/True_False_Numerical_Computation.pptx?rlkey=du5ar6hxh77rsmqeziewhd51b&st=n29hedph&dl=0) |  |
-| 5 | Q5 | Newton Interpolation Method | [Slides](https://www.dropbox.com/scl/fi/qovuhch54a4x0uiwcivd6/Newton_Interpolation.pptx?rlkey=o22dhmxw8bxewrcsjmebu0pm2&st=iufk1c35&dl=0) |  |
+| 3 | Q3 | Floating Point Laws | [Slides](https://www.dropbox.com/scl/fi/tea088vggvxrgt2ga9km8/Floating_Point_Laws.pptx?rlkey=s0e82p0jsyfqo9mgmtuz61ztv&st=hah11duv&dl=0) | [▶️ Watch](https://youtu.be/808SV0i5oq4?si=6G5KFE8KZb2Ln4im) |
+| 4 | Q4 | True/False Comparison | [Slides](https://www.dropbox.com/scl/fi/iz5zf8cusnat1wpf5968s/True_False_Numerical_Computation.pptx?rlkey=du5ar6hxh77rsmqeziewhd51b&st=n29hedph&dl=0) | [▶️ Watch](https://youtu.be/39k_ptgylC0?si=zYeX_F-bUWFHazbG) |
+| 5 | Q5 | Newton Interpolation Method | [Slides](https://www.dropbox.com/scl/fi/qovuhch54a4x0uiwcivd6/Newton_Interpolation.pptx?rlkey=o22dhmxw8bxewrcsjmebu0pm2&st=iufk1c35&dl=0) | [▶️ Watch](https://youtu.be/Sl8sp3u4YJQ?si=CxOTKbZllVBxbdZq) |
 
 ## MST 2
 
